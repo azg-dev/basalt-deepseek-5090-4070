@@ -1,3 +1,7 @@
+> **Personal copy.** This is a fork of the upstream patch set, pinned for a 5090 + RTX 5060 Ti 16 GB
+> box on Basalt `main` at `2fefceb0d`. What was checked, which switches change the maths, and what is
+> not verified are in [FORK-NOTES.md](FORK-NOTES.md). The text below is upstream's, unchanged.
+
 # basalt-deepseek-5090-4070
 
 > Patches for the [Basalt](https://github.com/jesdga95/basalt) engine that make DeepSeek V4.1 Flash (763B, 1-bit quant) read long prompts 2.7x to 3.1x faster and decode 1.7x to 1.9x faster on an RTX 5090 with a second, slower card.
